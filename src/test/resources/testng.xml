@@ -1,0 +1,14 @@
+<?xml version="1.0" encoding="UTF-8"?>
+
+<suite name="Test Reqres API Automation">
+
+    <test name="Test Get and Post">
+        <classes>
+            <class name="APITest"/>
+        </classes>
+<!--        <classes>-->
+<!--            <class name="AllureTest"/>-->
+<!--        </classes>-->
+    </test>
+
+</suite>
